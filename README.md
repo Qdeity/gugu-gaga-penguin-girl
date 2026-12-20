@@ -1,3 +1,21 @@
+# 飞科，飞飞鼠（Faker动画形象）
+
+## 图片展示
+
+以下为提供的角色三视图参考图和 Blender 建模视图。
+
+![角色三视图参考](renders/codex-clipboard-b1aaa1c1-9380-4724-8af3-dba7fb1cbfce.jpg)
+
+![Blender 正面视图](renders/codex-clipboard-add2c5cd-730e-41e4-a998-6be334d6f7a4.png)
+
+![Blender 侧面视图](renders/codex-clipboard-0fbfb9b4-5560-4f97-a4ab-f265a5aa47e2.png)
+
+## 仓库内企鹅女孩模型的渲染
+
+![企鹅女孩模型三视图](renders/final_turnaround.png)
+
+---
+
 # 企鹅兜帽女孩 · Blender 三视图重建
 
 这是依据 `reference_threeview.png` 单张参考图（左→右为正面 / 左侧面 / 背面）做的可编辑几何重建。目标是轮廓、比例、角色特征与三视图对应关系尽量接近参考；**它不是摄影测量结果，也不是宣称与参考逐像素一致的精确复制件**。详见下文「还原范围与已知偏差」。
