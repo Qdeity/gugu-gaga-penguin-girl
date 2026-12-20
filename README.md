@@ -1,14 +1,8 @@
-# 飞科，飞飞鼠（Faker动画形象）
+# 咕咕嘎嘎（企鹅女形象）
 
-## 图片展示
+## 效果展示
 
-以下为提供的角色三视图参考图和 Blender 建模视图。
-
-![角色三视图参考](renders/codex-clipboard-b1aaa1c1-9380-4724-8af3-dba7fb1cbfce.jpg)
-
-![Blender 正面视图](renders/codex-clipboard-add2c5cd-730e-41e4-a998-6be334d6f7a4.png)
-
-![Blender 侧面视图](renders/codex-clipboard-0fbfb9b4-5560-4f97-a4ab-f265a5aa47e2.png)
+![企鹅女 Blender 模型](renders/codex-clipboard-7f0c2d57-fb2e-4740-8e92-73bc0f10c284.png)
 
 ## 仓库内企鹅女孩模型的渲染
 
